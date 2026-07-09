@@ -1,0 +1,6 @@
+{
+  "name": "ENGINEER.LOG Portfolio",
+  "description": "알렉스 리버스의 AI 인프라 및 데이터 포트폴리오 사이트 (AI 포트폴리오 어시스턴트 포함)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -19,7 +19,7 @@ except ImportError:
     from rag_core import build_rag_engine
 
 # 환경변수 로드
-load_dotenv()
+load_dotenv(os.path.join(os.path.dirname(__file__), "..", ".env"))
 
 # FastAPI 앱 생성
 app = FastAPI(
